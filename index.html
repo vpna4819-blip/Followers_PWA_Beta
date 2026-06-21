@@ -31,7 +31,7 @@
             -webkit-tap-highlight-color: transparent;
         }
 
-        /* ബാക്ക്ഗ്രൗണ്ട് എഫക്റ്റ് */
+        /* Background Effects */
         .glow-circle-1, .glow-circle-2 {
             position: fixed; 
             border-radius: 50%;
@@ -67,7 +67,7 @@
             display: block;
         }
 
-        /* സ്ക്രോൾ സിസ്റ്റം */
+        /* Scrolling System */
         .scroll-container {
             position: relative;
             z-index: 1;
@@ -128,7 +128,7 @@
             margin-top: 15px; 
         }
 
-        /* --- വെബ്സൈറ്റ് ബട്ടണുകൾ --- */
+        /* --- Website Buttons --- */
         .buttons-container {
             display: grid;
             grid-template-columns: repeat(2, 1fr); 
@@ -205,13 +205,13 @@
             100% { transform: scale(1); opacity: 1; }
         }
 
-        /* --- ഹോം പേജിലെ പുതിയ രണ്ട് ബട്ടണുകളുടെ കണ്ടെയ്നർ --- */
+        /* --- Home Page Action Buttons Layout --- */
         .home-action-row {
             display: flex;
             width: 90%;
             max-width: 500px;
             gap: 15px;
-            margin-top: 5px;
+            margin-top: 45px; 
             margin-bottom: 40px;
         }
 
@@ -219,43 +219,50 @@
             flex: 1;
         }
 
+        /* --- പുതുക്കിയ പ്രീമിയം ലെതർ ബ്ലൂ Quick Note ബട്ടൺ (ഐക്കൺ ഒഴിവാക്കി ടെക്സ്റ്റ് സെന്റർ ചെയ്തു) --- */
         .home-quick-note-btn {
+            display: flex;
+            align-items: center;
+            justify-content: center;
             width: 100%;
-            background: rgba(255, 255, 255, 0.07);
+            background: linear-gradient(135deg, #0a1424, #102a45, #1d4ed8); /* Premium Leather Blue Gradient */
             backdrop-filter: blur(20px);
             -webkit-backdrop-filter: blur(20px);
-            border: 1px solid rgba(255, 255, 255, 0.18);
+            border: 1px solid rgba(59, 130, 246, 0.6); /* തിളക്കമുള്ള നീല ബോർഡർ */
             border-radius: 16px;
             color: #ffffff;
-            padding: 18px 0;
+            padding: 16px 0;
             font-size: 15px;
             font-weight: 600;
             letter-spacing: 0.5px;
             cursor: pointer;
-            box-shadow: 0 6px 20px rgba(0, 0, 0, 0.4);
-            transition: background 0.3s, transform 0.2s, border-color 0.3s;
+            box-shadow: 0 6px 20px rgba(0, 0, 0, 0.4), 0 0 15px rgba(59, 130, 246, 0.35); /* Soft Neon-Blue Glow Shadow */
+            transition: background 0.3s, transform 0.2s, border-color 0.3s, box-shadow 0.3s;
         }
         .home-quick-note-btn:active {
             transform: scale(0.98);
-            background: rgba(255, 255, 255, 0.15);
+            background: linear-gradient(135deg, #050c18, #0b1d30, #1e40af);
         }
 
-        /* പുതിയ ചുവന്ന Reset ബട്ടൺ ഡിസൈൻ */
         .home-reset-btn {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
             width: 100%;
             background: rgba(239, 68, 68, 0.15);
             backdrop-filter: blur(20px);
             -webkit-backdrop-filter: blur(20px);
             border: 1px solid rgba(239, 68, 68, 0.4);
-            border-radius: 16px;
             color: #ef4444;
-            padding: 18px 0;
+            border-radius: 16px;
+            padding: 16px 0;
             font-size: 15px;
             font-weight: 600;
             letter-spacing: 0.5px;
             cursor: pointer;
             box-shadow: 0 6px 20px rgba(239, 68, 68, 0.1);
-            transition: all 0.3s ease;
+            transition: background 0.3s, transform 0.2s, border-color 0.3s;
         }
         .home-reset-btn:active {
             transform: scale(0.98);
@@ -266,6 +273,13 @@
             border-color: rgba(46, 204, 113, 0.5) !important;
             background: rgba(46, 204, 113, 0.15) !important;
             box-shadow: 0 6px 20px rgba(46, 204, 113, 0.1);
+        }
+        
+        /* Reset SVG Icon */
+        .btn-icon {
+            width: 18px;
+            height: 18px;
+            stroke-width: 2.2;
         }
 
         /* --- QUICK NOTE PAGE STYLES --- */
@@ -310,7 +324,8 @@
             justify-content: flex-end;
             width: 100%;
             max-width: 450px;
-            margin: 0 auto 15px auto;
+            margin: 0 auto 10px auto;
+            height: 20px;
         }
 
         .auto-save-status {
@@ -332,8 +347,16 @@
         .input-group {
             display: flex;
             flex-direction: column;
-            gap: 6px;
+            gap: 8px;
             width: 100%;
+        }
+
+        .input-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-left: 2px;
+            padding-right: 2px;
         }
 
         .input-label {
@@ -341,8 +364,21 @@
             font-size: 13px;
             font-weight: 600;
             letter-spacing: 0.5px;
-            padding-left: 2px;
         }
+
+        .field-delete-btn {
+            color: #ef4444;
+            font-size: 11px;
+            font-weight: 700;
+            cursor: pointer;
+            text-transform: uppercase;
+            letter-spacing: 0.8px;
+            padding: 2px 6px;
+            background: rgba(239, 68, 68, 0.1);
+            border-radius: 4px;
+            transition: all 0.2s;
+        }
+        .field-delete-btn:active { background: rgba(239, 68, 68, 0.25); }
 
         .input-row {
             display: flex;
@@ -352,7 +388,7 @@
         }
 
         .glass-input, .glass-textarea {
-            flex: 1;
+            flex: 1; 
             background: rgba(255, 255, 255, 0.05);
             backdrop-filter: blur(10px);
             -webkit-backdrop-filter: blur(10px);
@@ -381,36 +417,17 @@
             font-family: inherit;
         }
 
-        .field-actions {
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-            justify-content: center;
-            gap: 4px;
-        }
-
-        /* ഡിലീറ്റ് ടെക്സ്റ്റ് 'Delete' എന്നാക്കി മാറ്റി */
-        .field-delete-btn {
-            color: #ef4444;
-            font-size: 10px;
-            font-weight: 700;
-            cursor: pointer;
-            text-transform: uppercase;
-            letter-spacing: 0.5px;
-        }
-        .field-delete-btn:active { opacity: 0.6; }
-
         .field-copy-btn {
             background: rgba(255, 255, 255, 0.1);
             color: #ffffff;
             border: 1px solid rgba(255, 255, 255, 0.18);
             border-radius: 8px;
-            padding: 6px 10px;
+            padding: 10px 12px;
             font-size: 12px;
             font-weight: 600;
             cursor: pointer;
             transition: all 0.2s ease;
-            min-width: 55px;
+            min-width: 60px;
             text-align: center;
             box-shadow: 0 2px 6px rgba(0,0,0,0.2);
         }
@@ -436,8 +453,8 @@
             font-size: 14px;
             font-weight: 600;
             text-align: center;
-            margin-top: 25px;
-            margin-bottom: 15px;
+            margin-top: 30px;
+            margin-bottom: 25px;
             cursor: pointer;
             letter-spacing: 0.5px;
             text-decoration: none;
@@ -445,22 +462,22 @@
             width: max-content;
             margin-left: auto;
             margin-right: auto;
+            padding: 5px 15px;
         }
         .delete-all-link:active { opacity: 0.7; }
 
-        /* --- താഴെയുള്ള പുതിയ Flex Row ലേഔട്ട് സംവിധാനം --- */
+        /* --- Flex Row Layout (Home + Plus) --- */
         .note-bottom-controls-bar {
             display: flex;
             width: 100%;
             max-width: 450px;
-            margin: 5px auto 15px auto;
+            margin: 0 auto 15px auto;
             align-items: center;
             gap: 12px;
             position: relative;
             box-sizing: border-box;
         }
 
-        /* തുടക്കത്തിൽ നല്ല നീളത്തിൽ കിടക്കാനുള്ള Home ബട്ടൺ */
         .back-home-btn {
             flex-grow: 1; 
             background: linear-gradient(135deg, rgba(255, 255, 255, 0.07), rgba(255, 255, 255, 0.12));
@@ -475,7 +492,7 @@
             cursor: pointer;
             letter-spacing: 0.8px;
             box-shadow: 0 4px 15px rgba(0,0,0,0.3);
-            transition: all 0.3s cubic-bezier(0.25, 1, 0.5, 1); /* റെസൈസ് സ്മൂത്ത് ആനിമേഷൻ */
+            transition: all 0.3s cubic-bezier(0.25, 1, 0.5, 1);
             text-align: center;
             white-space: nowrap;
         }
@@ -484,11 +501,10 @@
             background: rgba(255, 255, 255, 0.18);
         }
 
-        /* കൃത്യമായ വൃത്താകൃതിയിലുള്ള പ്ലസ് ബട്ടൺ */
         .plus-btn {
             width: 50px;
             height: 50px;
-            border-radius: 50%; /* Circle Shape */
+            border-radius: 50%;
             background: rgba(255, 255, 255, 0.08);
             border: 1px solid rgba(255, 255, 255, 0.2);
             color: #ffffff;
@@ -499,7 +515,7 @@
             justify-content: center;
             align-items: center;
             flex-shrink: 0;
-            transition: all 0.2s ease;
+            transition: all 0.3s cubic-bezier(0.25, 1, 0.5, 1);
             box-shadow: 0 4px 12px rgba(0,0,0,0.3);
         }
         .plus-btn:active {
@@ -507,7 +523,6 @@
             background: rgba(255, 255, 255, 0.18);
         }
 
-        /* നടുവിൽ തെളിഞ്ഞു വരുന്ന ഓപ്ഷൻ ബട്ടണുകൾ */
         .plus-options {
             display: none;
             gap: 8px;
@@ -616,10 +631,19 @@
 
             <div class="home-action-row">
                 <div class="action-col">
-                    <button class="home-quick-note-btn" onclick="switchTab('note')">Open Quick Note</button>
+                    <button class="home-quick-note-btn" onclick="switchTab('note')">
+                        <span>Open Quick Note</span>
+                    </button>
                 </div>
                 <div class="action-col">
-                    <button id="homeResetBtn" class="home-reset-btn" onclick="triggerHomeReset()">Reset</button>
+                    <button id="homeResetBtn" class="home-reset-btn" onclick="triggerHomeReset()">
+                        <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+                            <polyline points="23 4 23 10 17 10"></polyline>
+                            <polyline points="1 20 1 14 7 14"></polyline>
+                            <path d="M3.51 9a9 9 0 0 1 14.85-3.36L23 10M1 14l4.64 4.36A9 9 0 0 0 20.49 15"></path>
+                        </svg>
+                        <span id="homeResetText">Reset</span>
+                    </button>
                 </div>
             </div>
         </div>
@@ -640,48 +664,48 @@
                 <div class="input-fields-wrapper">
                     
                     <div class="input-group">
-                        <label class="input-label">Instagram Username</label>
+                        <div class="input-header">
+                            <label class="input-label">Instagram Username</label>
+                            <span class="field-delete-btn" onclick="clearStaticField('fieldIgUser')">Delete</span>
+                        </div>
                         <div class="input-row">
                             <input type="text" id="fieldIgUser" class="glass-input" placeholder="Enter username...">
-                            <div class="field-actions">
-                                <span class="field-delete-btn" onclick="clearStaticField('fieldIgUser')">Delete</span>
-                                <button class="field-copy-btn" onclick="copyFieldData('fieldIgUser', this)">Copy</button>
-                            </div>
+                            <button class="field-copy-btn" onclick="copyFieldData('fieldIgUser', this)">Copy</button>
                         </div>
                     </div>
 
                     <div class="input-group">
-                        <label class="input-label">Instagram Password</label>
+                        <div class="input-header">
+                            <label class="input-label">Instagram Password</label>
+                            <span class="field-delete-btn" onclick="clearStaticField('fieldIgPass')">Delete</span>
+                        </div>
                         <div class="input-row">
                             <input type="text" id="fieldIgPass" class="glass-input" placeholder="Enter password...">
-                            <div class="field-actions">
-                                <span class="field-delete-btn" onclick="clearStaticField('fieldIgPass')">Delete</span>
-                                <button class="field-copy-btn" onclick="copyFieldData('fieldIgPass', this)">Copy</button>
-                            </div>
+                            <button class="field-copy-btn" onclick="copyFieldData('fieldIgPass', this)">Copy</button>
                         </div>
                     </div>
 
                     <div class="input-group">
-                        <label class="input-label">Gmail Account</label>
+                        <div class="input-header">
+                            <label class="input-label">Gmail Account</label>
+                            <span class="field-delete-btn" onclick="clearStaticField('fieldGmail')">Delete</span>
+                        </div>
                         <div class="input-row">
                             <input type="email" id="fieldGmail" class="glass-input" placeholder="Enter gmail address...">
-                            <div class="field-actions">
-                                <span class="field-delete-btn" onclick="clearStaticField('fieldGmail')">Delete</span>
-                                <button class="field-copy-btn" onclick="copyFieldData('fieldGmail', this)">Copy</button>
-                            </div>
+                            <button class="field-copy-btn" onclick="copyFieldData('fieldGmail', this)">Copy</button>
                         </div>
                     </div>
 
                     <div id="dynamicLinksContainer" class="dynamic-links-box"></div>
 
                     <div class="input-group">
-                        <label class="input-label">General Note</label>
+                        <div class="input-header">
+                            <label class="input-label">General Note</label>
+                            <span class="field-delete-btn" onclick="clearStaticField('fieldGeneralNote')">Delete</span>
+                        </div>
                         <div class="input-row">
                             <textarea id="fieldGeneralNote" class="glass-textarea" placeholder="Type general notes here..."></textarea>
-                            <div class="field-actions">
-                                <span class="field-delete-btn" onclick="clearStaticField('fieldGeneralNote')">Delete</span>
-                                <button class="field-copy-btn" onclick="copyFieldData('fieldGeneralNote', this)">Copy</button>
-                            </div>
+                            <button class="field-copy-btn" onclick="copyFieldData('fieldGeneralNote', this)">Copy</button>
                         </div>
                     </div>
 
@@ -706,7 +730,7 @@
 
     <div class="popup-overlay" id="deletePopup">
         <div class="popup-box">
-            <p class="popup-msg">ഇത് ഡിലീറ്റ് ചെയ്താൽ പിന്നെ ഒരിക്കലും തിരിച്ചു കിട്ടില്ല. ഉറപ്പാണോ?</p>
+            <p class="popup-msg">Are you sure you want to delete all notes? This action cannot be undone.</p>
             <div class="popup-btns">
                 <button class="popup-btn btn-yes" onclick="confirmDelete(true)">Yes</button>
                 <button class="popup-btn btn-no" onclick="confirmDelete(false)">No</button>
@@ -716,21 +740,21 @@
 
 
     <script>
-        // ടാബുകൾ മാറാനുള്ള ഫങ്ക്ഷൻ
+        // Tab switching logic
         function switchTab(tabName) {
             const homePage = document.getElementById('home-page');
             const notePage = document.getElementById('note-page');
             if (tabName === 'home') {
                 homePage.classList.add('active');
                 notePage.classList.remove('active');
-                closePlusOptions(); // ഹോമിലേക്ക് പോകുമ്പോൾ പ്ലസ് ഓപ്ഷനുകൾ ഉണ്ടെങ്കിൽ തനിയെ ക്ലോസ് ചെയ്യാൻ
+                closePlusOptions(); 
             } else if (tabName === 'note') {
                 notePage.classList.add('active');
                 homePage.classList.remove('active');
             }
         }
 
-        // --- ഇൻപുട്ട് കോപ്പി ലോജിക് ---
+        // --- Input Copy Logic ---
         function copyFieldData(fieldId, btnElement) {
             const inputField = document.getElementById(fieldId);
             const textToCopy = inputField.value;
@@ -746,7 +770,7 @@
             });
         }
 
-        // --- ഡൈനാമിക് ലിങ്കുകളുടെ കോപ്പി ലോജിക് ---
+        // --- Dynamic Links Copy Logic ---
         function copyDynamicData(id, btnElement) {
             const input = document.querySelector(`.dynamic-link-input[data-id="${id}"]`);
             if (!input || !input.value.trim()) return;
@@ -761,7 +785,7 @@
             });
         }
 
-        // --- പ്ലസ് (+) ബട്ടൺ റെസൈസ് & ആനിമേഷൻ ലോജിക് ---
+        // --- Plus (+) Button Resize & Animation Logic ---
         let isPlusOpen = false;
         const plusOptions = document.getElementById('plusOptions');
         const noteHomeBtn = document.getElementById('noteHomeBtn');
@@ -769,11 +793,10 @@
 
         function togglePlusOptions() {
             if (!isPlusOpen) {
-                // ഓപ്ഷനുകൾ തുറക്കുന്നു, ഹോം ബട്ടൺ ചുരുങ്ങുന്നു
                 plusOptions.style.display = 'flex';
                 noteHomeBtn.style.flexGrow = '0';
-                noteHomeBtn.style.paddingLeft = '15px';
-                noteHomeBtn.style.paddingRight = '15px';
+                noteHomeBtn.style.paddingLeft = '18px';
+                noteHomeBtn.style.paddingRight = '18px';
                 notePlusBtn.style.transform = 'rotate(45deg)';
                 notePlusBtn.style.borderColor = '#ef4444';
                 notePlusBtn.style.color = '#ef4444';
@@ -784,7 +807,6 @@
         }
 
         function closePlusOptions() {
-            // ഓപ്ഷനുകൾ പൂട്ടി ഹോം ബട്ടൺ പഴയ രൂപത്തിലേക്ക് നീളുന്നു
             plusOptions.style.display = 'none';
             noteHomeBtn.style.flexGrow = '1';
             notePlusBtn.style.transform = 'rotate(0deg)';
@@ -793,7 +815,7 @@
             isPlusOpen = false;
         }
 
-        // --- ഡൈനാമിക് ലിങ്ക് ആഡിങ് സിസ്റ്റം ---
+        // --- Dynamic Link Creation ---
         let dynamicLinks = [];
         try {
             const savedLinks = localStorage.getItem('dynamicLinks');
@@ -807,9 +829,8 @@
                 value: ''
             };
             dynamicLinks.push(newLink);
-            localStorage.setItem('dynamicLinks', JSON.stringify(dynamicLinks));
             renderDynamicLinks();
-            closePlusOptions(); // സെലക്ട് ചെയ്ത ശേഷം ഓപ്ഷൻ തനിയെ ക്ലോസ് ആകും
+            closePlusOptions(); 
             autoSaveAllNotes();
         }
 
@@ -821,13 +842,13 @@
                 const group = document.createElement('div');
                 group.className = 'input-group';
                 group.innerHTML = `
-                    <label class="input-label">${link.type} Link</label>
+                    <div class="input-header">
+                        <label class="input-label">${link.type} Link</label>
+                        <span class="field-delete-btn" onclick="deleteDynamicField('${link.id}')">Delete</span>
+                    </div>
                     <div class="input-row">
                         <input type="url" class="glass-input dynamic-link-input" data-id="${link.id}" value="${escapeHtml(link.value)}" placeholder="Paste ${link.type.toLowerCase()} link...">
-                        <div class="field-actions">
-                            <span class="field-delete-btn" onclick="deleteDynamicField('${link.id}')">Delete</span>
-                            <button class="field-copy-btn" onclick="copyDynamicData('${link.id}', this)">Copy</button>
-                        </div>
+                        <button class="field-copy-btn" onclick="copyDynamicData('${link.id}', this)">Copy</button>
                     </div>
                 `;
                 container.appendChild(group);
@@ -842,7 +863,7 @@
             return str.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;").replace(/'/g, "&#039;");
         }
 
-        // --- ഡിലീറ്റ് ലോജിക്കുകൾ ---
+        // --- Individual Deletes ---
         function clearStaticField(fieldId) {
             const el = document.getElementById(fieldId);
             if (el) {
@@ -854,13 +875,14 @@
 
         function deleteDynamicField(id) {
             dynamicLinks = dynamicLinks.filter(l => l.id !== id);
-            localStorage.setItem('dynamicLinks', JSON.stringify(dynamicLinks));
+            const linksToSave = dynamicLinks.filter(l => l.value.trim() !== '');
+            localStorage.setItem('dynamicLinks', JSON.stringify(linksToSave));
             renderDynamicLinks();
             saveStatus.innerText = "Saved";
         }
 
 
-        // --- ഓട്ടോ സേവ് (Debounce) ---
+        // --- Auto Save (Debounce with Filter Rules) ---
         const fieldIds = ['fieldIgUser', 'fieldIgPass', 'fieldGmail', 'fieldGeneralNote'];
         const saveStatus = document.getElementById('saveStatus');
         let saveTimeout = null;
@@ -880,12 +902,14 @@
                     const index = dynamicLinks.findIndex(l => l.id === id);
                     if (index !== -1) { dynamicLinks[index].value = input.value; }
                 });
-                localStorage.setItem('dynamicLinks', JSON.stringify(dynamicLinks));
+                
+                const linksToSave = dynamicLinks.filter(l => l.value.trim() !== '');
+                localStorage.setItem('dynamicLinks', JSON.stringify(linksToSave));
                 saveStatus.innerText = "Saved";
             }, 1000);
         }
 
-        // ആപ്പ് ലോഡ് ചെയ്യുമ്പോൾ
+        // On App Load
         window.addEventListener('DOMContentLoaded', () => {
             fieldIds.forEach(id => {
                 const savedValue = localStorage.getItem(id);
@@ -896,7 +920,7 @@
             });
             renderDynamicLinks();
 
-            // വെബ്സൈറ്റ് ബട്ടൺ ഹിസ്റ്ററി കാണിക്കാൻ
+            // Load Website History
             const buttonStates = JSON.parse(localStorage.getItem('buttonStates') || '{}');
             for (const [btnId, count] of Object.entries(buttonStates)) {
                 const btn = document.querySelector(`[data-id="${btnId}"]`);
@@ -912,7 +936,7 @@
             if (el) el.addEventListener('input', autoSaveAllNotes);
         });
 
-        // ഡിലീറ്റ് ഓൾ പോപ്പ്അപ്പ്
+        // Delete All Logic
         const deletePopup = document.getElementById('deletePopup');
         function openDeletePopup() { deletePopup.style.display = 'flex'; }
 
@@ -932,28 +956,24 @@
             }
         }
 
-
-        // --- ഹോം പേജിലെ പുതിയ Reset ബട്ടൺ ലോജിക് ---
+        // --- Home Page 'Reset' Button Logic ---
         const homeResetBtn = document.getElementById('homeResetBtn');
+        const homeResetText = document.getElementById('homeResetText');
 
         function triggerHomeReset() {
-            resetApp(); // പഴയ എല്ലാ വെബ്സൈറ്റ് വിസിറ്റ് ഹിസ്റ്ററിയും മാറ്റുന്നു
-            
-            // ബട്ടൺ താൽക്കാലികമായി 'Done!' ആകുന്നു
-            homeResetBtn.innerText = "Done!";
+            resetApp(); 
+            homeResetText.innerText = "Done!";
             homeResetBtn.classList.add('done-state');
         }
 
         function restoreResetButtonText() {
-            // ഉപയോക്താവ് പുതിയ ഏതെങ്കിലും വെബ്സൈറ്റ് ലിങ്ക് ഞെക്കിയാൽ ബട്ടൺ പഴയ രൂപത്തിലാകും
             if (homeResetBtn.classList.contains('done-state')) {
-                homeResetBtn.innerText = "Reset";
+                homeResetText.innerText = "Reset";
                 homeResetBtn.classList.remove('done-state');
             }
         }
 
-
-        // വെബ്സൈറ്റ് വിസിറ്റ് ഹിസ്റ്ററി സെഷൻ ലോജിക്
+        // Website History Memory Check
         if (!sessionStorage.getItem('sessionActive')) {
             localStorage.removeItem('buttonStates');
             localStorage.removeItem('leaveTime');
@@ -967,7 +987,7 @@
 
         triggers.forEach(trigger => {
             trigger.addEventListener('click', function(e) {
-                restoreResetButtonText(); // റീസെറ്റ് ബട്ടൺ ടെക്സ്റ്റ് വീണ്ടും പഴയപടിയാക്കുന്നു
+                restoreResetButtonText(); 
                 
                 const url = this.getAttribute('data-url');
                 if (url) {
